@@ -1,0 +1,17 @@
+session id: 6
+scan url: http://127.0.0.1:8000/scan/eyJzaWQiOjYsInciOjExOTc1MjYwOH0.b...
+scan 4 -> HTTP 200
+scan 5 -> HTTP 422
+scan 6 -> HTTP 422
+scan 7 -> HTTP 422
+scan 8 -> HTTP 422
+scan 3 -> HTTP 422
+scan 1 -> HTTP 422
+scan 9 -> HTTP 422
+scan 12 -> HTTP 422
+scan 2 -> HTTP 422
+scan 11 -> HTTP 422
+scan 10 -> HTTP 422
+--- result ---
+attendance rows for student1 in the session: 1
+duplicate rejections logged: 11

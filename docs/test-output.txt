@@ -1,0 +1,30 @@
+
+   PASS  Tests\Feature\QrAttendanceTest
+  ✓ valid token records attendance                                       0.18s  
+  ✓ duplicate scan is rejected and logged not a second row               0.02s  
+  ✓ expired token is rejected with reason                                0.01s  
+  ✓ token one window old is still accepted                               0.01s  
+  ✓ tampered token is rejected                                           0.01s  
+  ✓ token for another session is rejected                                0.01s  
+  ✓ not enrolled student is rejected                                     0.01s  
+  ✓ closed session is rejected                                           0.01s  
+  ✓ present inside grace late after                                      0.02s  
+  ✓ session grace override beats group default                           0.01s  
+  ✓ manual override needs reason and is attributed                       0.02s  
+  ✓ manual override replaces scan row without duplicating                0.02s  
+  ✓ other teacher cannot override                                        0.01s  
+  ✓ student cannot open session or fetch token                           0.01s  
+  ✓ teacher token endpoint returns qr image and rotation                 0.03s  
+  ✓ token rotates every fifteen seconds                                  0.01s  
+  ✓ only one open session per group                                      0.16s  
+  ✓ live status counts                                                   0.02s  
+  ✓ attendance rate maths                                                0.01s  
+  ✓ open session does not drag rate                                      0.01s  
+  ✓ csv export                                                           0.01s  
+  ✓ rejection log filters by reason                                      0.02s  
+  ✓ login and pages render                                               0.03s  
+  ✓ guest is redirected to login                                         0.01s  
+
+  Tests:    24 passed (84 assertions)
+  Duration: 0.77s
+
