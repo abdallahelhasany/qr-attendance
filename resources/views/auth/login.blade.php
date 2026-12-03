@@ -18,4 +18,5 @@
     <button class="btn" type="submit" style="width:100%">Log in</button>
   </form>
 </div>
+<p class="demo-note">Demo accounts: <code>teacher@qrattendance.test</code> (teacher), <code>student1@qrattendance.test</code> (student, also student2 to student14)<br>Password: <code>password</code></p>
 @endsection
